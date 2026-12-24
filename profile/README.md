@@ -1,5 +1,0 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wynton-ltd/.github/main/profile/wynton.png" width="160" alt="Wynton, a small brown wren in a top hat">
-</p>
-
-<h1 align="center">A friend who's good with money.</h1>
